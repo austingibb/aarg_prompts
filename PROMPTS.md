@@ -85,7 +85,7 @@ Be accurate rather than flattering about your own progress. Work described as fi
 Recaps what was discussed, decided, and completed in the current session.
 
 ```
-Summarize everything discussed and decided and done in this chat so I can recall the important things we worked on/discussed.
+Summarize the context of this chat with [low/medium/high/xhigh/max] verbosity.
 ```
 
 ### 4. Single Commit
